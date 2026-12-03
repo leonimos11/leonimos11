@@ -1,16 +1,25 @@
-## Hi there 👋
+# Merhaba 👋
 
-<!--
-**leonimos11/leonimos11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Öne çıkan projeler
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/leonimos11/kutuphanem-demo">Kütüphanem</a></h3>
+<p>Türkçe kişisel kütüphane uygulaması; kitap baskılarını, fiziksel kopyaları, rafları ve ödünç kayıtlarını ayrı yönetir.</p>
+<p><a href="https://leonimos11.github.io/kutuphanem-demo/">Tarayıcı demosu</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/leonimos11/yerel-donusturucu">Yerel Dönüştürücü</a></h3>
+<p>PNG, JPEG, WebP ve HEIC görsellerini cihazda dönüştüren, web ve masaüstünde çalışan Türkçe uygulama.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/leonimos11/karga-iha">Karga İHA</a></h3>
+<p>İHA öğrenci takımı için tanıtım sitesi; takımın çalışma alanlarını, projelerini ve etkinliklerini gösterir.</p>
+<p><a href="https://leonimos11.github.io/karga-iha/">Takım sitesini aç</a></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
