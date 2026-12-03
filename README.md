@@ -20,6 +20,9 @@
 <p>İHA öğrenci takımı için tanıtım sitesi; takımın çalışma alanlarını, projelerini ve etkinliklerini gösterir.</p>
 <p><a href="https://leonimos11.github.io/karga-iha/">Takım sitesini aç</a></p>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/leonimos11/video-indirmece">Video İndirmece</a></h3>
+<p>Doğrudan HTTPS video, ses ve görsel bağlantılarını kontrol edip indiren Türkçe React/TypeScript uygulaması; webde ve Windows/macOS masaüstünde çalışır.</p>
+</td>
 </tr>
 </table>
